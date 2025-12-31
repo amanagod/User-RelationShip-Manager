@@ -12,7 +12,7 @@ app.use(express.json());
 const whitelist = [
   'http://localhost:3000', // local dev
   'http://localhost:5173', // local dev
-  'https://userrelatitonshitp.up.railway.app',
+  process.env.FRONTEND_URL,
 ];
 
 const corsOptions = {
