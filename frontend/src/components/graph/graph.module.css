@@ -1,0 +1,83 @@
+.container {
+  width: 100%;
+  height: 100%;
+}
+
+.center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.error {
+  color: var(--color-danger);
+  font-size: 1rem;
+}
+
+/* ─── Custom Node ─── */
+.userNode {
+  padding: 12px;
+  border-radius: var(--radius-lg);
+  color: #fff;
+  text-align: center;
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  transition: all var(--transition);
+  user-select: none;
+}
+
+.userNode:hover {
+  filter: brightness(1.1);
+}
+
+.nodeAge {
+  font-size: 0.8rem;
+  opacity: 0.9;
+}
+
+.nodeScore {
+  font-size: 0.75rem;
+  margin-top: 2px;
+  opacity: 0.85;
+}
+
+.nodeHobbies {
+  margin-top: 4px;
+  font-size: 0.7rem;
+  opacity: 0.8;
+}
+
+.handle {
+  width: 12px !important;
+  height: 12px !important;
+  background: #fff !important;
+  border: 2px solid var(--color-primary) !important;
+  border-radius: 50% !important;
+}
+
+/* ─── Legend ─── */
+.legend {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(8px);
+  padding: 10px 16px;
+  border-radius: var(--radius-md);
+  font-size: 0.8rem;
+}
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.legendDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+}

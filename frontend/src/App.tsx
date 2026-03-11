@@ -1,9 +1,6 @@
-import React from "react";
-import AppLayout from "./components/Layout/AppLayout";
-import "./App.css";
+import React from 'react';
+import AppLayout from './components/layout/AppLayout';
 
-const App: React.FC = () => {
-  return <AppLayout />;
-};
+const App: React.FC = () => <AppLayout />;
 
 export default App;
